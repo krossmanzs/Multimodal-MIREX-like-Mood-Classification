@@ -1,0 +1,95 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# =========================
+# Virtual Environment
+# =========================
+.venv/
+venv/
+env/
+ENV/
+tf215/
+
+# =========================
+# Jupyter / Notebook
+# =========================
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# =========================
+# Dataset & Raw Data
+# =========================
+data/
+dataset/
+datasets/
+raw_data/
+processed_data/
+cache/
+downloads/
+
+# =========================
+# Model Artifacts
+# =========================
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.joblib
+*.pkl
+
+# =========================
+# Training Outputs
+# =========================
+runs/
+logs/
+checkpoints/
+weights/
+outputs/
+wandb/
+
+# =========================
+# Audio / MIDI Files
+# =========================
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.mid
+*.midi
+
+# =========================
+# Experiment Tracking
+# =========================
+mlruns/
+tensorboard/
+lightning_logs/
+
+# =========================
+# OS / Editor Noise
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Env & Secrets
+# =========================
+.env
+.env.*
+*.key
+*.pem
+
+# =========================
+# Build / Export
+# =========================
+dist/
+build/
