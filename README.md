@@ -1,5 +1,16 @@
 # 🎵 Multimodal Music Emotion Recognition
 
+### Anggota Kelompok 2
+
+| No | NIM | Nama |
+| :---: | :---: | :--- |
+| 1 | 120140086 | Reza Chairul Manam |
+| 2 | 122140026 | Muhammad Rafif Vivaldi |
+| 3 | 122140079 | Cornelius Linux |
+| 4 | 122140087 | Festus Mikhael |
+| 5 | 122140093 | Chandra Budi Wijaya |
+| 6 | 122140144 | Dwi Arthur Revangga |
+
 Project ini bertujuan untuk memprediksi emosi dari musik menggunakan pendekatan Multimodal Deep Learning. Model ini menggabungkan tiga modalitas data sekaligus:
 
 1. Audio (MP3) - Diekstrak menggunakan fitur MFCC & RMS.
